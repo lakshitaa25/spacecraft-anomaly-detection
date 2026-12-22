@@ -2,8 +2,7 @@
 
 An LSTM that learns to predict normal spacecraft telemetry and flags the moments when reality stops matching the prediction. Built on real NASA data from the SMAP satellite and the Curiosity (MSL) rover, and meant for mission teams who want fewer false alarms when monitoring telemetry.
 
-![A catch: channel P-11](main_plot.png)
-
+![A catch: channel P-11](main_plot.png.png)
 *Channel P-11 (a catch): the smoothed prediction error (bottom) rises above the alarm line (green dashed) inside the real anomalies (red). Chosen as a good example.*
 
 ![A miss: channel P-1](failure_plot.png)
